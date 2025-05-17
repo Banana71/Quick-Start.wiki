@@ -10,6 +10,8 @@ Select a page from the right-hand side of this page.
 
 # MiniDexed - Quick Start Guide
 
+A brief introduction to using the miniDexed
+
 __NOTE:__ This Quick Start Guide assumes a Raspberry Pi 2, Zero 2 or later, with Rotary Encoder and Display. Other hardware configurations are possible.
 
 ## First Things First
