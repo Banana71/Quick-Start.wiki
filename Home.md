@@ -105,11 +105,13 @@ The Performance "MultiTimbral" in Bank 128_Laboratory is a good starting point f
 * ...
 * TG8 → MIDI Channel 8
 Each Tone Generator can be edited independently.
+![Performance Tables](https://github.com/user-attachments/assets/627c80b1-31b3-4a6e-b558-4eea620f91e0)
 
 ## Usefull Links
 MiniDexed Homepage - [https://github.com/probonopd/MiniDexed](https://github.com/probonopd/MiniDexed)
 MiniDexed Wiki - [https://github.com/probonopd/MiniDexed/wiki](https://github.com/probonopd/MiniDexed/wiki)
 Dexed Homepage - [https://asb2m10.github.io/dexed/](https://asb2m10.github.io/dexed/)
 Sounds for miniDexed - [https://github.com/Banana71/Soundplantage](https://github.com/Banana71/Soundplantage)
+
 
 This miniDexed - Quick Start Guide was written by [__Banana71__](https://github.com/Banana71).
