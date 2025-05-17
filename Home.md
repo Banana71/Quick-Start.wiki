@@ -14,11 +14,15 @@ A brief introduction to using the miniDexed
 
 __NOTE:__ This Quick Start Guide assumes a Raspberry Pi 2, Zero 2 or later, with Rotary Encoder and Display. Other hardware configurations are possible.
 
+***
+
 ### What is miniDexed?
 
 The **miniDexed** is a DIY synthesizer that emulates eight DX7s, an 8-channel mixer, reverb, and a compressor as acting a limiter — all running on a Raspberry Pi (version 2 or higher).
 
 The DX7 simulation is based on the excellent open-source software Dexed.
+
+***
 
 ### TG – Tone Generator
 In miniDexed, each Dexed instance is referred to as a Tone Generator (TG) — labeled TG1 to TG8. For each TG, you can adjust the sound (DX7 patch), volume, panning, reverb send, detune, cutoff, resonance, pitch bend, portamento, poly/mono mode, modulation, and the MIDI channel.
@@ -60,6 +64,8 @@ D:\performance\128_Laboratory\000009_1TG Perf..ini
 D:\performance\128_Laboratory\000010_Drum Map.ini
 ```
 
+***
+
 ### Getting Started
 
 Power up your MiniDexed and set your MIDI keyboard to **MIDI Channel 1**.
@@ -73,7 +79,7 @@ With the encoder, you control everything:
 * Double-click: Don’t panic - that's the Home function! Return to the top-level menu at “TG1”.
 Anyone who has equipped their miniDexed with buttons or operates it with the help of a MIDI controller will of course have to rethink this accordingly.
 
-### Menu table
+## Menu table
 
 ![TG Table](https://github.com/user-attachments/assets/9df0ddc1-809f-49c3-84c3-cb6ecc7b9ab2)
 
