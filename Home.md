@@ -78,12 +78,12 @@ Anyone who has equipped their miniDexed with buttons or operates it with the hel
 
 It takes some practice to master the operation with only one encoder but it gets better with time, believe me😅
 
-### Loading a Performance
+## Loading a Performance
 * At the top-level menu, navigate to Performance.
 * Press the encoder once to open the submenu, the display will show "Performance" and "Load".
 * Press the encoder again to access the Performance selection.
 * Rotate to select a Performance and press to load it.
-### Change the Performance Bank
+## Change the Performance Bank
 * At the top-level menu, navigate to Performance.
 * Press the encoder once to open the submenu
 * Navigate to Bank 
@@ -91,13 +91,13 @@ It takes some practice to master the operation with only one encoder but it gets
 * Rotate to select a Performance Bank and press to load it.
 * The quickest way to access the „Performance Load menu“ from here is this: Long press – rotate left to "Load" then short press and you'll be back in the Performance Load menu.
 
-### Master Volume
+## Master Volume
 * Start from the top level menu and navitgate to Master Volume.
 * Press once: "Master Volume" appears with a volume bar.
 * Rotate to set the level.
 * Long-press to return to the previous menu.
 
-### Multitimbral Operation
+## Multitimbral Operation
 The miniDexed can be used in a variety of ways. The included Performances are mostly single-player sounds, meaning the tone generators are layered and all play the same notes as those played by the MIDI keyboard. However, it is also possible to control multitimbral sounds from a DAW. 
 The Performance "MultiTimbral" in Bank 128_Laboratory is a good starting point for using a DAW or sequncer. Each TG is assigned its own MIDI channel:
 * TG1 → MIDI Channel 1
@@ -106,7 +106,7 @@ The Performance "MultiTimbral" in Bank 128_Laboratory is a good starting point f
 * TG8 → MIDI Channel 8
 Each Tone Generator can be edited independently.
 
-### Usefull Links
+## Usefull Links
 MiniDexed Homepage - [https://github.com/probonopd/MiniDexed](https://github.com/probonopd/MiniDexed)
 MiniDexed Wiki - [https://github.com/probonopd/MiniDexed/wiki](https://github.com/probonopd/MiniDexed/wiki)
 Dexed Homepage - [https://asb2m10.github.io/dexed/](https://asb2m10.github.io/dexed/)
