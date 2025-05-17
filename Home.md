@@ -115,6 +115,7 @@ MiniDexed Wiki - [https://github.com/probonopd/MiniDexed/wiki](https://github.co
 Dexed Homepage - [https://asb2m10.github.io/dexed/](https://asb2m10.github.io/dexed/)
 
 Sounds for miniDexed - [https://github.com/Banana71/Soundplantage](https://github.com/Banana71/Soundplantage)
+
 👉 For further questions, visit the [MiniDexed Discussion Forum](https://github.com/probonopd/MiniDexed/discussions)
 
 ## Acknowledgment
