@@ -105,9 +105,9 @@ The Performance "MultiTimbral" in Bank 128_Laboratory is a good starting point f
 * ...
 * TG8 → MIDI Channel 8
 Each Tone Generator can be edited independently.
-## Tabels
-These tables do not contain all the parameters of a performance, they are only intended for easy understanding
-The NoteLimitLow and NoteLimitHigh lines are not yet accessible from the MiniDexed menu.
+## Performance tabels
+These tables do not contain all the parameters of a performance, they are only intended for easy understanding. The NoteLimitLow and NoteLimitHigh lines are not yet accessible from the MiniDexed menu. 
+
 ![Performance Tables](https://github.com/user-attachments/assets/627c80b1-31b3-4a6e-b558-4eea620f91e0)
 
 ## Usefull Links
